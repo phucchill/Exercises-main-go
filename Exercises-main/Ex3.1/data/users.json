@@ -1,0 +1,12 @@
+[
+  {
+    "username": "Mario",
+    "password": "123456",
+    "balance": 1000
+  },
+  {
+    "username": "GOKU",
+    "password": "654321",
+    "balance": 1250
+  }
+]
